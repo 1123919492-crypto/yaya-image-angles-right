@@ -1,0 +1,5 @@
+{
+  "name": "AI 场景导演",
+  "description": "专业级 AI 摄影工具。上传图片，自由调整景别、视角、旋转和摇摄镜头，重构完美画面。由 Gemini 2.5 Flash Image 驱动。",
+  "requestFramePermissions": []
+}
